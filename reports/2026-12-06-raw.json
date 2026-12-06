@@ -1,0 +1,1452 @@
+{
+  "date": "2026-12-06",
+  "reddit": [],
+  "hackernews": [
+    {
+      "source": "HackerNews",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "score": 76,
+      "num_comments": 14,
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "score": 1023,
+      "num_comments": 706,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "score": 55,
+      "num_comments": 15,
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+    },
+    {
+      "source": "HackerNews",
+      "title": "The bitter lesson for agent memory",
+      "score": 209,
+      "num_comments": 68,
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Open Music Theory",
+      "score": 79,
+      "num_comments": 13,
+      "url": "https://viva.pressbooks.pub/openmusictheory/"
+    },
+    {
+      "source": "HackerNews",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "score": 115,
+      "num_comments": 34,
+      "url": "https://oleksgorpynich.com/blog/claude-drone"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "score": 95,
+      "num_comments": 27,
+      "url": "https://github.com/ActionRetro/nugget-linux"
+    },
+    {
+      "source": "HackerNews",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "score": 247,
+      "num_comments": 47,
+      "url": "https://www.openbridge.no"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "score": 40,
+      "num_comments": 2,
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Two-Photon Mesoscope",
+      "score": 17,
+      "num_comments": 1,
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "score": 33,
+      "num_comments": 0,
+      "url": "https://github.com/baidu/Unlimited-SVG/"
+    },
+    {
+      "source": "HackerNews",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "score": 589,
+      "num_comments": 294,
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+    },
+    {
+      "source": "HackerNews",
+      "title": "The need for at least a third mobile OS option",
+      "score": 187,
+      "num_comments": 138,
+      "url": "https://blog.ovalerio.net/archives/3359"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+      "score": 9,
+      "num_comments": 1,
+      "url": "https://new.life.com/stories-details/michael-levin-consciousness"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "score": 362,
+      "num_comments": 129,
+      "url": "https://mistral.ai/products/vibe/"
+    }
+  ],
+  "appstore": [
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 1,
+      "app_id": "6760173601",
+      "name": "Muse from Meta",
+      "artist": "Meta Platforms, Inc.",
+      "summary": "Muse is your personal AI agent that gets things done, always working on what matters to you. It manages email, books dinners, tracks budgets, and finds deals, with your approval.\n\nPERSONAL PRODUCTIVITY\nMuse takes the busywork off your plate. It manages scheduling conflicts, books reservations, sets reminders, and follows up with people, so birthdays, plans, and deadlines don't slip. Stay on top of your calendar, email, and daily tasks without carrying it all in your head.\n\nSHOPPING & DEALS\nMuse "
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 2,
+      "app_id": "6448311069",
+      "name": "ChatGPT",
+      "artist": "OpenAI OpCo, LLC",
+      "summary": "Introducing ChatGPT for iOS: OpenAI’s latest advancements at your fingertips.\n\nThis official app is free, syncs your history across devices, and brings you the latest from OpenAI, including the new image generator.\n\nWith ChatGPT in your pocket, you’ll find:\n\n· Image generation–Generate original images from a description, or transform existing ones with a few simple words. \n· Advanced Voice Mode–Tap the soundwave icon to have a real-time convo on the go. Settle a dinner table debate, or practice "
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 3,
+      "app_id": "6473753684",
+      "name": "Claude by Anthropic",
+      "artist": "Anthropic PBC",
+      "summary": "Meet Claude, your AI problem solver and thinking partner. Claude works with you to write, research, code, and tackle complex problems and hard questions with depth and precision. It enhances your thinking and expands what you're capable of, right from your phone.\n\nAI WRITING ASSISTANT \n\nTurn rough ideas into polished work. Whether you're crafting social media posts, professional emails, or complex reports, Claude refines tone, structure, and clarity, iterating with you until your voice comes thr"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 4,
+      "app_id": "6477489729",
+      "name": "Google Gemini",
+      "artist": "Google",
+      "summary": "From your morning commute to late-night deep dives, Google Gemini is your personal, proactive and powerful AI assistant.\n\nWHY USERS LOVE GEMINI\n• Our latest models, Gemini 4 Carbon and Gemini Omni, unlock a new world of productivity and creativity.\n• Solve complex workflows, write advanced code, and analyze data easily with Google’s newest frontier model.\n• Daily Brief agent gives you a personalized morning brief and organizes exactly what you need to know to start your day.\n• Talk things out wi"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 5,
+      "app_id": "422689480",
+      "name": "Gmail - Email by Google",
+      "artist": "Google",
+      "summary": "The official Gmail app brings the best of Gmail to your iPhone and iPad with helpful AI features, robust security, real-time notifications, multiple account support, and intelligent search that works across all your mail.\n\nWith the Gmail app, you can:\n• Make Gmail your default email app on iOS\n• Stay up to date on your latest packages, upcoming events, bills, and travel details with helpful summary cards\n• Declutter your inbox with built-in email subscription management\n• Use Gemini* in Gmail to"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 6,
+      "app_id": "1558240027",
+      "name": "Meta AI",
+      "artist": "Meta Platforms, Inc.",
+      "summary": "Meta AI is your personal AI assistant — connected to the world, but rooted in yours. It answers, creates, and helps get things done.\n\n• Do more: Meta AI can take on bigger tasks—get daily briefings and reminders, stay on top of your email and calendar, build shopping lists, track workout plans, and more.\n\n• Get creative: Create and edit images with Meta Al's newest image generation capabilities. Use presets inspired by trending styles or easily create your own. Easily edit photos just by sketchi"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 7,
+      "app_id": "6670324846",
+      "name": "Grok",
+      "artist": "X Corp.",
+      "summary": "Grok is a powerful AI assistant developed by SpaceXSI. Designed to be maximally truthful, useful, and curious, Grok helps you get better answers, create faster, and understand the world in real time. Whether you need intelligent conversation, advanced research, coding help, or high-quality image and video generation, Grok delivers.\n\nAI Assistant\nAsk anything and get fast, well-reasoned replies. Have Grok do deep research on the web, solve complex problems in math, science, and coding, or analyze"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 8,
+      "app_id": "983156458",
+      "name": "Microsoft Authenticator",
+      "artist": "Microsoft Corporation",
+      "summary": "Use Microsoft Authenticator for easy, secure sign-ins for all your online accounts using multi-factor authentication, passwordless, or password autofill. You also have additional account management options for your Microsoft personal, work or school accounts.\n\nGetting started with multi-factor authentication\n\nMulti factor authentication (MFA)provides a second layer of security. When enabled, during login after entering your password, you’ll be asked for an additional way to prove it’s really you"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 9,
+      "app_id": "1370293473",
+      "name": "VPN - Super Unlimited Proxy",
+      "artist": "Mobile Jump Pte Ltd",
+      "summary": "VPN - Super Unlimited Proxy is a free VPN and proxy app for iPhone, iPad and Mac. Connect in one tap and enjoy unlimited bandwidth and fast speeds, no account or sign-up required. Optional Premium plans add 10Gbps speeds, streaming-optimized servers, and more server locations. With 1B+ downloads, VPN Super is built for everyday browsing, streaming, gaming, and staying protected on public WiFi.\n\nFREE VPN FEATURES\n- Unlimited VPN: no time limits or usage caps\n- 40+ free server locations, including"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 10,
+      "app_id": "507874739",
+      "name": "Google Drive",
+      "artist": "Google",
+      "summary": "Google Drive lets you securely store, intelligently organize and collaborate on files and folders from anywhere, on any device.\n\nWith Drive, you can:\n• Safely store and access your files anywhere\n• Edit and store 100+ file types, including PDFs, Office files, videos and more\n• Scan and upload paper documents using your device’s camera\n• Quickly access recent and important files\n• Search for files by name and content\n• Filter files by type, last modified date and more\n• Share and set permissions "
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 11,
+      "app_id": "6443686328",
+      "name": "Link to Windows",
+      "artist": "Microsoft Corporation",
+      "summary": "You love your phone. So does your PC. Get instant access to everything you love on your phone, right from your PC. To get started, connect your iPhone with the Phone Link Feature on your Windows PC.\r\n Enjoy these Phone Link features on your PC: \r\n\r\n • Make and receive calls\r\n • Manage your phone's notifications \r\n • Read and reply to text messages\r\n • View your phone contacts\r\n • Share files between your phone and PC \r\n\r\nPhone Link for iOS requires iPhone running iOS 16 or higher, and a PC with "
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 12,
+      "app_id": "842842640",
+      "name": "Google Docs",
+      "artist": "Google",
+      "summary": "Create, edit, and collaborate on online documents with the Google Docs app.\n\nWork together in real time\n• Share documents with your team\n• Edit, comment, and add action items in real time\n\nCreate anywhere, anytime—even offline\n• Capture spontaneous ideas on the fly\n• Get things done, even on the go, with offline mode\n• Save time and add polish with easy-to-use templates\n\nEdit and share multiple file types\n• Open a variety of files, including Microsoft Word files, right in Google Docs\n• Frictionl"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 13,
+      "app_id": "6794501026",
+      "name": "Grok Bot",
+      "artist": "X Corp.",
+      "summary": "Meet Grok Bot, AI teammates and AI coworkers you can hand real work to. Grok Bots sign in, work across your tools and websites, and keep going even after you close your laptop. \n\nMessage an AI agent from iPhone or desktop like a coworker, and it takes projects from start to finish instead of leaving you with another chat draft.\n\nGROK BOT WORKS WHERE YOU WORK\nLog Grok Bot in once. It uses your apps and websites just like you would, including tools that are harder to navigate: vendor portals, ad m"
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 14,
+      "app_id": "842849113",
+      "name": "Google Sheets",
+      "artist": "Google",
+      "summary": "Create, edit, and collaborate on spreadsheets with the Google Sheets app. With Sheets you can:\n\n* Create new spreadsheets or edit existing ones\n* Share spreadsheets and collaborate with others in the same spreadsheet at the same time\n* Work anywhere, anytime - even offline\n* Format cells, enter/sort data, view charts, insert formulas, use find/replace, and more\n* Never worry about losing your work -- everything is automatically saved as you type\n* Open, edit, and save Excel files\n\nGoogle Sheets "
+    },
+    {
+      "source": "AppStore-Productivity",
+      "genre": "Productivity",
+      "rank": 15,
+      "app_id": "951937596",
+      "name": "Microsoft Outlook",
+      "artist": "Microsoft Corporation",
+      "summary": "Outlook lets you bring all your email accounts and calendars in one convenient spot. Whether it’s staying on top of your inbox or scheduling the next big thing, we make it easy to be your most productive, organised and connected self.\n\nHere's what you'll love about Outlook for iOS:\n\n- Focus on the right things with our smart inbox - we help you sort between messages you need to act on straight away and everything else.\n- Swipe to quickly schedule, delete and archive messages.\n- Share your meetin"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 1,
+      "app_id": "6753807741",
+      "name": "frenzy - friends only",
+      "artist": "Fire Apps Ltd",
+      "summary": "Frenzy is the free social app ONLY for your BFFs.\n\nShare pics, create your digital scrapbook, raise virtual pets, play daily games and much more.\n\nNo followers. No algorithm. No strangers. Just your bffs.\n\nSHARE REAL MOMENTS\n- Share moments with friends-only snaps and a friends-only feed\n- Capture unfiltered moments\n\nDAILY CHECK-INS WITH FRIENDS\n- Raise a virtual pet with your BFF\n- Track how much water you drink with friends\n- Daily fit check in your private group\n\nDIGITAL SCRAPBOOK\n- Create a "
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 2,
+      "app_id": "284815942",
+      "name": "Google",
+      "artist": "Google",
+      "summary": "Download the Google app to find quick answers, explore your interests, and ask anything on your mind in any way. Try AI in Google Search with AI Mode, Lens, Search Live, and more.\n\nFeature highlights*:\n\n• AI Mode: Get AI-powered responses to your toughest questions with AI Mode–talk, type, or snap a photo to get started, and ask follow-up questions to dig deeper. You’ll continue to see a range of helpful links so you can keep exploring across the web.\n• Google Lens: See something you like? Snap "
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 3,
+      "app_id": "535886823",
+      "name": "Google Chrome",
+      "artist": "Google",
+      "summary": "Chrome helps you do what’s possible on the web. Download the fast, secure browser by Google.\n\nGET THE BEST OF GOOGLE IN CHROME\n\n• SEARCH WITH GOOGLE - Search and get answers on Google fast. Use your voice to search hands-free.\n• GOOGLE LENS - Search what you see on your screen or with your camera.\n• GOOGLE TRANSLATE - Explore the web in 130+ languages. Translate entire sites in one click.\n\nBROWSE WITH BEST-IN-CLASS SECURITY\n\n• ENHANCED PROTECTION MODE - Browse confidently with the highest level "
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 4,
+      "app_id": "1395696823",
+      "name": "Govee Home",
+      "artist": "Shenzhen Intellirocks Tech Co. Ltd.",
+      "summary": "Govee Home is an app to help you manage your smart devices.\n-Check the status of your device in real time\n-Connect new devices in seconds\n-Enjoy the artistry & magic of lighting effects\n-Get a first look at new tech and share your ideas\n-Fast and efficient customer service\n\n[HealthKit]\n-GoveeHome has integrated with HealthKit. You may choose to sync your weight, BMI and body fat percentage data to Apple Health.\n-GoveeHome does not obtain or retrieve any data from Apple Health."
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 5,
+      "app_id": "1510944943",
+      "name": "Cleanup: Phone Storage Cleaner",
+      "artist": "CODEWAY TECHNOLOGIES - FZCO",
+      "summary": "Clean up your iPhone and optimize storage in seconds. \n\nRemove duplicate photos, videos, and junk emails. Cleanup helps you clear your camera roll, merge duplicate contacts, compress videos, and organize storage — all in one app.\n\nOPTIMIZE STORAGE – FREE UP SPACE WITH ONE TAP\nRunning low on space? Cleanup gives you powerful tools to take control:\n- Delete duplicate photos and videos\n- Remove similar screenshots and lookalike videos\n- Compress large files without losing quality\n- Clean up spam an"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 6,
+      "app_id": "1539090879",
+      "name": "TV Remote - Universal Control",
+      "artist": "EVOLLY.APP",
+      "summary": "TV Remote is the ultimate solution for controlling your Smart TV from the comfort of your phone. With its easy-to-use interface and compatibility with various TV brands such as Samsung, Roku, LG, Sony, FireTV, AndroidTV, Vizio, and Hisense, this app lets you take charge of your TV viewing experience. You can connect your device to your TV via WIFI, and enjoy full control of your TV functions, including volume, channels, input sources, and more, right from your mobile device. Whether you're watch"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 7,
+      "app_id": "6480077263",
+      "name": "Epic Games",
+      "artist": "Epic Games Inc.",
+      "summary": "Connect with friends across the Epic Ecosystem, with secure sign-in wherever you play. The Epic Games app brings your conversations together with cross-platform text and voice chat, and includes Epic Authenticator for fast, secure login on any device. Note: You can't access the Epic Games Store using this app.\n\nEpic Parties and Voice Chat\n\n• Start a party and jump into voice with friends across Fortnite, the Epic Games Launcher, and mobile\n• Voice keeps running in the background when you minimiz"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 8,
+      "app_id": "388497605",
+      "name": "Google Authenticator",
+      "artist": "Google",
+      "summary": "Google Authenticator adds an extra layer of security to your online accounts by adding a second step of verification when you sign in. This means that in addition to your password, you'll also need to enter a code that is generated by the Google Authenticator app on your phone.\n\nThe verification code can be generated by the Google Authenticator app on your phone, even if you don't have a network or cellular connection.\n\n• Sync your Authenticator codes to your Google Account and across your devic"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 9,
+      "app_id": "416023011",
+      "name": "My Verizon",
+      "artist": "Verizon Wireless",
+      "summary": "Meet the My Verizon app. It’s everything Verizon, all in one place. Launch the app and get your latest personalized view of customizable shortcuts, your current balance, bill savings, perks, offers and more. And to find what you’re looking for faster, switch between different app sections using the tab bar. \n\nWhat’s inside:\nThere’s loyalty you’ll love, featuring Verizon Shine for daily drops, epic experiences and more. Plus, opt in to start scoring 3% cash back every single month with Verizon Do"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 10,
+      "app_id": "309172177",
+      "name": "AT&T",
+      "artist": "AT&T Services, Inc.",
+      "summary": "One app, every connection. The all-new AT&T app gives you unprecedented access, control, and insight with a sleek, reimagined interface. \n\nShop our best deals, pay your bill, manage your account and connections, and get help when you need it. A powerful AI assistant is always available to answer questions, resolve issues, and guide you to the right plans, devices, and upgrades.\n\nWith clear visibility into your network, you can track data usage, locate a device, refresh your connection, manage do"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 11,
+      "app_id": "1130498044",
+      "name": "Apple Support",
+      "artist": "Apple",
+      "summary": "Need help? Get the support you need for the Apple products you love—all in one place. Apple Support gives you personalized access to solutions for all of your Apple products and services. Learn how to manage your subscriptions, reset your Apple Account password, and more. Chat with us to troubleshoot an issue, or get guided, step-by-step solutions to resolve it yourself. And if you decide to visit the Genius Bar or an Apple Authorized Service Provider, Apple Support can help you find a nearby st"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 12,
+      "app_id": "1537177988",
+      "name": "Starlink",
+      "artist": "SpaceX",
+      "summary": "Starlink delivers high-speed Internet almost anywhere on Earth.\n\nThe Starlink app is here to help you:\n\n• Identify the install location that will ensure the best quality of service\n• Check for obstructions that can interfere with service\n• Set up your Starlink hardware\n• Verify your WiFi connection\n• Receive alerts for service issues\n• Access your connectivity statistics\n• Identify devices connected to your network\n• Troubleshoot connectivity issues\n• Contact support"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 13,
+      "app_id": "1178765645",
+      "name": "Xfinity",
+      "artist": "Comcast",
+      "summary": "Your Xfinity experience, enhanced.\n\nEasily manage all your services in one place with the Xfinity app. Plus discover the power of NOW.\n\nNOW is a simple new way to get internet and mobile. It’s just what you want, and nothing you don’t. With all-in monthly pricing. Backed by Xfinity.\n\nXfinity customers also get:\n\n•\t24/7 real-time support anytime you need it.\n•\tTools to help you seamlessly activate your equipment and test your internet speed.\n•\tXfinity Rewards. Enjoy special perks, unique experien"
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 14,
+      "app_id": "1013961111",
+      "name": "Blink Home Monitor",
+      "artist": "Immedia Semiconductor",
+      "summary": "Get more value, simplicity, and convenience with Blink smart home security. See and speak to people and pets, right from the Blink app with features like HD live view, infrared night vision, and crisp two-way audio. Connect to an Alexa-enabled device to engage live view, arm and disarm your system, and more using your voice. Plus, use the Blink app to customize motion alerts, and set activity and privacy zones, so you only get notified about the activity you care about. With wired, plug-in, and "
+    },
+    {
+      "source": "AppStore-Utilities",
+      "genre": "Utilities",
+      "rank": 15,
+      "app_id": "1625671285",
+      "name": "Bambu Handy",
+      "artist": "上海轮廓科技有限公司",
+      "summary": "Remotely control your Bambu Lab 3D printers, explore MakerWorld’s vast library of free models, and print your favorite designs with one tap！\n\nRemote Printer Control\n- Remotely operate the machine to start and stop printing whenever needed\n- Get real-time printing status and resolve errors promptly\n- Access to learning resources and step-by-step instructions to fix printing problems\n- High-resolution live view of the printing process\n- Automatic records of the printing process to help diagnose pr"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 1,
+      "app_id": "1043837948",
+      "name": "Oura",
+      "artist": "Oura Health Oy",
+      "summary": "Meet Oura Ring - the revolutionary smart ring that translates your body’s most meaningful messages to transform how you feel every day. \n\nThe award-winning Oura App is your personal health companion, delivering valuable insights and daily recommendations to help you to make health and wellness a daily practice. \n\nTHREE DAILY SCORES\nYour Sleep, Activity, and Readiness scores give you a clear understanding of the state of your body with actionable guidance on how to stay balanced.\n\nACCURATE BY DES"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 2,
+      "app_id": "1638253339",
+      "name": "AHEALTH: Get Healthy Get Paid",
+      "artist": "Gravity Labs Co., Ltd.",
+      "summary": "Moneywalk, the global app with 8 million downloads worldwide, is now AHEALTH.\t\t\t\t\t\nAHEALTH stands for All for your Health\t\t\t\t\t\nWe help you build healthy habits, and reward you for keeping them.\t\t\t\t\t\n\t\t\t\t\t\n■ The more you use the app, the younger you get every day\t\t\t\t\t\nHave you ever imagined getting younger each day?\t\t\t\t\t\nKeep up with the healthy habits AHEALTH recommends for you.\t\t\t\t\t\nAHEALTH will help you enjoy a healthy, happy life for years to come.\t\t\t\t\t\n\t\t\t\t\t\n■ Find out your bio age\t\t\t\t\t\nYour"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 3,
+      "app_id": "6479529917",
+      "name": "BitePal: Food Calorie Tracker",
+      "artist": "Reface Lithuania UAB",
+      "summary": "Meet BitePal — a gamified food tracking app with an AI scanner. Snap your meals, track effortlessly, and let a cute raccoon turn your weight goals into fun, easy habits you'll actually stick to.\n\nLOG MEALS IN SECONDS\nSkip the boring manual input. BitePal scans your food from a photo and instantly shows a clear nutrition score, key highlights, and simple guidance. Just snap, check, and go — tracking your meals has never been faster.\n\nTRACK CALORIES, WATER AND FASTING\n- Stay on top of your goals w"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 4,
+      "app_id": "399857015",
+      "name": "Planet Fitness",
+      "artist": "Planet Fitness Holdings, LLC",
+      "summary": "Welcome to the Planet Fitness App \n\nThe PF app is the ultimate companion for your fitness journey, designed with your goals in mind to guide your workout experience both in and outside of the Club. We believe fitness should be accessible for all, which is why both non-members and members have access to a library of on-demand routines and workout videos, helpful exercise tutorials for extra guidance, detailed activity tracking, and a personalized Fitness Profile to celebrate your wins. You can ev"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 5,
+      "app_id": "1038369065",
+      "name": "Flo Cycle & Period Tracker",
+      "artist": "FLO HEALTH UK LIMITED",
+      "summary": "Flo Health is a science-backed cycle, ovulation, pregnancy, and period tracker with over 570 million downloads worldwide.*\n\nTrack your period (regular or irregular), predict ovulation, learn to spot fertile signs, follow your baby’s growth with Flo Health’s pregnancy tracker, and explore perimenopause symptoms. Flo Health is here to support your menstrual cycle and female health journey.\n\nWhy choose Flo Health for period and ovulation tracking?\nFlo Health is more than a basic calendar — it's a p"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 6,
+      "app_id": "426826309",
+      "name": "Strava: Run, Bike, Walk",
+      "artist": "Strava, Inc.",
+      "summary": "*App Store Award Winner -Apple Watch App of the Year*\n\nStrava makes fitness tracking social. We house your entire active journey in one spot – and you get to share it with friends. Here’s how:\n\n• Record everything – runs, rides, hikes, yoga and over 50+ other sport types. Think of Strava as the homebase of your movement.\n\n• See the full story of your strength training – Lifting in the gym weekly, doing HIIT workouts, and showing up to your group weight training classes? Use your favorite device "
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 7,
+      "app_id": "971023427",
+      "name": "Sweatcoin Walking Step Counter",
+      "artist": "Sweatco Ltd",
+      "summary": "Step up your fitness game with Sweatcoin! \n\nLooking for a fun way to boost your fitness & get rewarded? Sweatcoin, the viral walking app, is here to transform your steps into real-world rewards! Earn Sweatcoins with every step you take and redeem them for exclusive gadgets, sports gear, and amazing experiences in our marketplace! \n\nThe more you walk, the more you earn! And the more you earn, the more you walk! \n\n\nDiscover the benefits:\n\n- Effortless step tracking: Sweatcoin’s pedometer runs smoo"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 8,
+      "app_id": "6480417616",
+      "name": "Cal AI - Calorie Tracker",
+      "artist": "Viral Development LLC",
+      "summary": "HOW TO USE CAL AI:\n\n1) Answer lifestyle questions to build your plan\n\n2) Snap a photo of your meal*\n\n3) Get your nutritional breakdown*\n\nIf you want to get your dream body, Cal AI will help you get there with less time spent than anyone else.\n\nWe aren't another complicated diet app. We want to empower everyone to be confident in their bodies with minimal time spent, but you have to work hard. We will support you and give you the tools and information you need.\n\nIf you have any ideas or questions"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 9,
+      "app_id": "583446403",
+      "name": "Garmin Connect™",
+      "artist": "Garmin",
+      "summary": "The Garmin Connect™ app is your one-stop source for health and fitness data. Whether you’re training for a race, keeping active or just staying on top of your health, Garmin Connect provides the information and inspiration you need to reach your goals. \n \nOnce you pair your phone(1)with a Forerunner®, Venu®, fēnix® or another compatible Garmin device(2), you can review your tracked activities and health metrics. Plus, you can create workouts, build courses and challenge your friends on the leade"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 10,
+      "app_id": "1092799236",
+      "name": "Yuka - Food & Cosmetic Scanner",
+      "artist": "Yuca",
+      "summary": "◆ 90 MILLION USERS ◆\n\nYuka is a free mobile app that allows you to scan the barcodes of food and personal care products and instantly see their impact on your health. A rating and detailed information help you understand the analysis of each product.\n\nWhen a product has a negative impact on your health, Yuka also recommends similar but healthier alternative products.\n\n◆ A 100% INDEPENDENT PROJECT ◆\n\nYuka is a 100% independent project : product reviews and recommendations of healthier alternative"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 11,
+      "app_id": "1502936453",
+      "name": "LADDER Strength Training Plans",
+      "artist": "Ladder Technologies, Inc.",
+      "summary": "Try Ladder COMPLETELY FREE for 7 days. NO PAYMENT collected during trial.\n\nLADDER IS THE #1 APP FOR STRENGTH TRAINING\nApple's 2025 App of the Year Finalist\nApple's Editors Choice Award\nWomen's Health 2026 Best Overall\nCNET 2026 Best Strength Training App\n\nLadder gives you a structured, coach-built workout plan for every day — new each week, easy to follow, and designed for home or gym. No more guesswork, no more showing up not knowing what to do.\n\nA NEW WORKOUT PLAN EVERY DAY — Structured progre"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 12,
+      "app_id": "6752903766",
+      "name": "Exposr - Food Product Scanner",
+      "artist": "Nagia LLC",
+      "summary": "Take control of what you and your family are eating.\n\nExposr is the food scanner app designed to help you uncover hidden ingredients, avoid harmful additives and seed oils, and make smarter choices every time you shop. Whether you want to reduce processed foods or find cleaner alternatives, Exposr gives you the clarity you need to build lasting healthy habits.\n\n**WHY PEOPLE TRUST EXPOSR**\n\nEXPOSE UNHEALTHY FOODS\nScan products in seconds and reveal what’s really inside. Exposr analyzes additives,"
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 13,
+      "app_id": "1454213029",
+      "name": "WeWard - Walking Rewards App",
+      "artist": "WEWARD",
+      "summary": "Transform your walking into winning as you step count with WeWard. Walking is great for your health, and your steps are worth more than you think.WeWarders walk 24% more on average—your body will thank you! Whether you're walking to stay fit, earn rewards, or give back to causes you love, every step counts. \n\nJoin 20 million WeWarders already tracking their progress and staying in shape with every step. Cash out rewards, redeem gifts and exclusive deals, or use your rewards to support charities."
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 14,
+      "app_id": "6738506984",
+      "name": "Scrambly: Earn Money Walking",
+      "artist": "Scrambly",
+      "summary": "Scrambly is a walking rewards app that helps people earn cash and gift card rewards from their daily steps. Track your movement, reach step goals, join challenges, and turn everyday activity into rewards.\n\nWhether you’re walking to work, running errands, taking a daily walk, or simply trying to stay more active, Scrambly gives your steps more value.\n\nEARN REWARDS FOR WALKING\nEarn points from the steps you already take throughout your day. Keep your phone with you, track your movement, and build "
+    },
+    {
+      "source": "AppStore-HealthFitness",
+      "genre": "HealthFitness",
+      "rank": 15,
+      "app_id": "6754181498",
+      "name": "San Antonio Marathon",
+      "artist": "Brooksee, LLC",
+      "summary": "San Antonio Marathon app is for race day tracking to receive turn-by-turn instructions and for your friends and family to track your progress in real-time."
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 1,
+      "app_id": "1605170923",
+      "name": "GoWish - Your Digital Wishlist",
+      "artist": "Onskeskyen ApS",
+      "summary": "What can GoWish be used for?\nGoWish is your digital wishlist, where you can create and save all your wishes in one place. Download the GoWish app, create a profile, and add wishes that you can easily share with all your friends. The app makes it easy for your friends and family to reserve and purchase your wishes.\n\nWith the app, you can create your gift wishes wherever you are. You can add wishes to your wishlists from any online store in the world - there are no limitations.\n\nAlso, use the app "
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 2,
+      "app_id": "932002377",
+      "name": "Drawnames | Secret Santa app",
+      "artist": "Meetrix Online",
+      "summary": "Simplify gift exchanges, manage wish lists and start Creating Magic Moments™ together with the Secret Santa app from Drawnames.\n\nPlanning a Secret Santa gift exchange? Whether it's for Christmas, Hanukkah, Diwali, Kwanzaa, or any other occasion. Drawnames makes organizing fun and easy. No account needed—just download the app, create your group, and let us handle the rest. From setting exclusions to creating and sharing wish lists and discovering the perfect gift, Drawnames makes gift exchanges s"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 3,
+      "app_id": "1662982304",
+      "name": "Partiful: Party Invite Maker",
+      "artist": "Partiful",
+      "summary": "The easiest way to plan and discover social events. Create free event invite pages, send text updates, sell tickets, and find the best events near you.\n\nACTUALLY FUN EVENT PAGES\n- Create pages for any event — birthdays, pregames, dinners, game nights, watch parties, group trips, bachelor/bachelorettes, weddings, and more\n- Make it aesthetic with page themes, effects, and event posters—or upload your own\n- Guests can see who else is going and add comments, GIFs, and photos to the page\n\nINVITE FRI"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 4,
+      "app_id": "1222822904",
+      "name": "SmartThings",
+      "artist": "Samsung Electronics Co., Ltd.",
+      "summary": "Quickly and easily connect and control your smart home devices through SmartThings.\nSmartThings is compatible with 100s of smart home brands. So, you can control all of your smart home gadgets in one place, including your Samsung Smart TV and smart home appliances.\nWith SmartThings, you can connect, monitor and control multiple smart home devices quicker and easier. Connect your Samsung smart TVs, smart appliances, smart speakers and brands like Ring, Nest and Philips Hue - all from one app.\nThe"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 5,
+      "app_id": "429047995",
+      "name": "Pinterest",
+      "artist": "Pinterest, Inc.",
+      "summary": "Pinterest is a place of endless possibilities. You can:\n- Discover everyday inspiration\n- Shop styles you love\n- Try and learn something new \n\nCreate boards, save Pins and make collages of all your inspiration. Unlock billions of ideas, from fashion tips and easy recipes to DIY projects and fresh ways to redo your space. Creating the life you love? \n\nIt's Possible."
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 6,
+      "app_id": "1111876388",
+      "name": "T-Life",
+      "artist": "T-Mobile",
+      "summary": "Whether you’re shopping, managing your account and devices, looking for a new plan, or snagging exclusive benefits, start with the T-Life app.  \n\n•\tShopping for a new device? Shop our widest selection without leaving your couch.\n•\tAccess exclusive benefits including Netflix On Us and savings on travel and dining.\n•\tGet freebies, fun perks, and a chance at epic prizes on T-Mobile Tuesday.\n•\tTry the Best Network and some of our favorite benefits for 30 days. For free. \n•\tSwitch to T-Mobile. Check "
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 7,
+      "app_id": "926252661",
+      "name": "Ring - Always Home",
+      "artist": "Ring.com",
+      "summary": "Know what’s happening at home from wherever you are with Ring Video Doorbells, Security Cameras and Alarm systems, and Smart Lights. Ring Doorbells and Cameras can send you instant alerts when someone’s at your door or motion is detected. Keep an eye on what matters with live HD video and greet visitors with Two-Way Talk. With a Ring Protect subscription (or free trial), you can review, save, and share Ring videos.\n\nRing Smart Lights let you control and schedule lighting easily. Some models can "
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 8,
+      "app_id": "1450175505",
+      "name": "Giftful - Wishlist & Registry",
+      "artist": "Giftful LLC",
+      "summary": "Giftful: Your Wishlist for Everything\n\nSave everything you want, discover your next favorite find, and share wishlists with the people who matter most.\n\nGiftful is the universal wishlist and shopping companion that lets you save products from any store, organize ideas for every part of your life, compare prices, discover inspiration, and share lists with friends and family. Whether you’re planning your next purchase, creating a holiday wishlist, or building a wedding or baby registry, Giftful ke"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 9,
+      "app_id": "680819774",
+      "name": "Google Home",
+      "artist": "Google",
+      "summary": "The Google Home app helps you get the most out of Gemini for Home.\n\nSee your home at a glance\nThe Google Home app is designed to show you the status of your home and keep you up to date with what you may have missed.\n\nKeep up with what’s important\nUpdated design and streamlined organization help you group your devices into dashboards and easily navigate your settings. Plus you can check in on your home anytime.\n\nScan camera events quickly\nThe camera live view and history interface makes it easie"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 10,
+      "app_id": "944011620",
+      "name": "Amazon Alexa",
+      "artist": "AMZN Mobile LLC",
+      "summary": "Use the Amazon Alexa app to manage Alexa-enabled devices, control music playback, view shopping lists on the go, keep track of upcoming reminders, check on active timers and much more. When you enable hands-free with Alexa, you can talk to Alexa by simply saying “Alexa” when the app is on your screen. The more you use Alexa, the more she adapts to your voice, vocabulary and personal preferences.\n\nDISCOVER MORE\n• Get more out of your Echo device through personalized feature recommendations from A"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 11,
+      "app_id": "751594890",
+      "name": "Elfster: The Secret Santa App",
+      "artist": "Elfster, Inc.",
+      "summary": "The #1 Secret Santa App for Gift Exchanges, Wishlists & Holiday Planning\n\nElfster is the premier Secret Santa app that makes organizing gift exchanges effortless, fast, and completely free. Whether you're planning Christmas, Hanukkah, Eid Al-Fitr, birthdays, weddings, or any other special occasion, our Secret Santa generator and gift registry app features ensure perfect gift-giving every time.\n\nWhy Choose Elfster? Free, Easy & Fast Gift Exchanges\n- 100% FREE: No hidden fees, subscriptions, or pr"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 12,
+      "app_id": "993504342",
+      "name": "LG ThinQ",
+      "artist": "LG Electronics, Inc.",
+      "summary": "Connect your IoT home appliances to the LG ThinQ app.\nEnjoy effortless product control, smart care, and convenient automation in one simple solution.\n\n■ Discover the convenience of smart home appliances through the Home tab.\n - Control your IoT home appliances from anywhere with our app.\n - Get personalized recommendations for managing appliances based on usage history.\n  - Find out ways to better make use of the app's features from \"\"Explore\"\"\n■ Upgrade your products and your living spaces from"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 13,
+      "app_id": "1462875428",
+      "name": "Roborock",
+      "artist": "Beijing Roborock Technology Co., Ltd.",
+      "summary": "Roborock App is a dedicated application designed to control Roborock’s smart hardware devices. \nIt supports network-enabled products in Roborock’s robotic vacuum cleaners, wet and dry vacuum cleaners, and molecular sieve-based washer dryers.\nYou can remotely control smart devices and check their status and cleaning progress through this app anytime, anywhere.\nEasily unlock more advanced features through the Roborock app.\n\n【Roborock Robotic Vacuum Cleaner】\n· Check the cleaning map and path anywhe"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 14,
+      "app_id": "595287172",
+      "name": "Hinge Dating App: Match & Date",
+      "artist": "Hinge, Inc.",
+      "summary": "HINGE, DESIGNED TO BE DELETED\nHinge is the dating app for people who want to get off of dating apps. With profiles that show your personality through text, photos, video, and voice, you have unique conversations that lead to great dates. \n\nHOW WE GET YOU OFF HINGE\nWhen it comes to online dating, people are so busy matching that they’re not actually connecting, in person, where it counts. Hinge is on a mission to change that. So we built an app that’s designed to be deleted. Here’s how:\n\n* We qui"
+    },
+    {
+      "source": "AppStore-Lifestyle",
+      "genre": "Lifestyle",
+      "rank": 15,
+      "app_id": "547702041",
+      "name": "Tinder Dating App: Date & Chat",
+      "artist": "Tinder LLC",
+      "summary": "Tinder is the place to meet someone new and see where a spark might lead. With millions of people nearby and around the world, Tinder makes dating fun and helps you find someone who matches your vibe, interests, and intentions.\n\nHOW IT WORKS\nMeeting new people on Tinder feels easy and natural. Every match is a chance to meet someone interesting and enjoy the kind of dating experience that feels fun, relaxed, and right for you. Conversations unfold at your pace and help you figure out who you gen"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 1,
+      "app_id": "570060128",
+      "name": "Duolingo: Learn Languages",
+      "artist": "Duolingo",
+      "summary": "Learn a new language, chess & more with the world's most downloaded education app! Duolingo is the fun, free app for learning 40+ languages through quick, bite-sized lessons. Practice speaking, reading, listening & writing to build your vocabulary & grammar skills.\n\nDesigned by learning experts & loved by hundreds of millions worldwide, our lessons make learning effective & fun and help you prepare for real conversations in Spanish, French, Japanese, Korean, Chinese, Italian, German, English and"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 2,
+      "app_id": "6478287397",
+      "name": "Learna: Speak & Learn English",
+      "artist": "CODEWAY TECHNOLOGIES - FZCO",
+      "summary": "Ready to Speak English Confidently? \n\nWelcome to Learna AI English Tutor App, your all-in-one solution for mastering the English language! Learn English with grammar, speaking, reading, pronunciation, and vocabulary practices designed to enhance your proficiency in every aspect of the language.\n\nWith Learna AI, you can speak English confidently and effectively through interactive conversations. Our app takes your language learning journey beyond traditional methods. Whether you're a beginner or "
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 3,
+      "app_id": "1208138685",
+      "name": "Toca Boca World: Game & Play",
+      "artist": "Toca Boca AB",
+      "summary": "Welcome to a world where your imagination comes first! Make up stories in the colourful locations, and customize your own buildings – you can style your own outfits too!\n\nToca Boca World is all about open-ended play. There are no rules, just colorful ways to be creative. Build your world, and fill it with characters, pets, shops and all kinds of houses!\n\nAlmost everything inside Toca Boca World is customizable, or you can jump straight in and play! Try running a café, become a hair stylist, camp"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 4,
+      "app_id": "1445023295",
+      "name": "Deepstash: Smarter Every Day!",
+      "artist": "Brainstash, Inc",
+      "summary": "Learn something new in just 5 minutes a day with carefully curated ideas from the world's most popular books, presented through beautiful art and a delightfully focused reading experience.\n\nStop Scrolling Social Media -> Download Deepstash -> Use it for 5 min/day -> Become the smartest person in the room.\n\nJoin 11 million+ people discovering powerful insights from books like Atomic Habits, The Psychology of Money, Think and Grow Rich, and hundreds more, all distilled into bite-sized ideas you ca"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 5,
+      "app_id": "1482780647",
+      "name": "Imprint: Visual Micro Learning",
+      "artist": "Polywise, Inc.",
+      "summary": "Imprint is your visual guide to the world's most important knowledge.\n\n- Master essential topics in psychology, philosophy, history, finance, leadership, business, health, science, technology and more.\n\n- Understand complex concepts quickly, with elegant visuals that clarify key ideas and help you stay focused.\n\n- Take challenging daily quizzes that help you retain what you've learned. \n\n- Save and review the insights and visuals that matter most to you.\n\n- Complete a chapter in two minutes or l"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 6,
+      "app_id": "1002043426",
+      "name": "Lingokids x Sonic Games",
+      "artist": "Monkimun Inc",
+      "summary": "Fast. Fun. Now on Lingokids.\nSonic the Hedgehog and friends have taken over with a brand new collection of exclusive games! Join Sonic, Tails, Knuckles and Amy for fast paced action, high speed challenges and non-stop fun, with Dr. Eggman stirring up trouble along the way. Gotta go play!\n\nLingokids is the ultimate destination for kids fun without compromise. The platform offers more than 4000 interactive games, songs, and shows loved by kids and trusted by grown-ups around the world. Designed to"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 7,
+      "app_id": "924620788",
+      "name": "Google Classroom",
+      "artist": "Google",
+      "summary": "Classroom is a free service for schools, non-profits, and anyone with a personal Google account. Classroom makes it easy for learners and instructors to connect—inside and outside of schools. Classroom saves time and paper, and makes it easy to create classes, distribute assignments, communicate, and stay organized.\n\nClassroom is designed to help teachers create, collect, and grade assignments paperlessly, including time-saving features like the ability to automatically make a copy of a Google D"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 8,
+      "app_id": "1131203560",
+      "name": "Kahoot! Play & Create Quizzes",
+      "artist": "Kahoot ASA",
+      "summary": "Play engaging quiz games , create your own kahoots, and learn something new! Kahoot! brings the magic of learning to students, teachers, trivia fans, and lifelong learners.\n\nHere’s what you can do with the Kahoot! app, now available in English, Spanish (LATAM), French, German, Italian, Brazilian Portuguese, Japanese, Dutch, Turkish, Polish, Arabic, Simplified Chinese, Traditional Chinese, Norwegian, Swedish, Danish, Ukrainian and Korean:\n\nYoung students\n- Make your school projects awesome by bui"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 9,
+      "app_id": "908126679",
+      "name": "ParentSquare",
+      "artist": "ParentSquare",
+      "summary": "What is ParentSquare?\n\nParentSquare helps schools and families stay connected and informed—all in one easy place. Whether it’s a quick message from a teacher, an important alert from the district, or a reminder about tomorrow’s field trip, ParentSquare makes sure families never miss a thing.\n\nWhy families and teachers love ParentSquare:\n\n• Simple, easy-to-use app and website\n• Messages are automatically translated into 190+ languages\n• Best-in-class safety and security practices\n• One place for "
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 10,
+      "app_id": "1542571008",
+      "name": "Gauth: AI Study Companion",
+      "artist": "GAUTHTECH PTE. LTD.",
+      "summary": "Gauth is the premier AI study companion powered by advanced multi-model AI! Trusted by millions, Gauth provides comprehensive conceptual learning support across all subjects and grades. Experience a smarter way to master your studies and elevate your academic understanding today!\nKEY FEATURES\n► STEP-BY-STEP LEARNING GUIDANCE Master complex concepts with ease. Gauth AI provides detailed, step-by-step explanations and process guidance to clarify study concepts, helping you build a solid academic f"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 11,
+      "app_id": "1610516671",
+      "name": "Gizmo: AI Tutor",
+      "artist": "GIZMO AI LTD",
+      "summary": "Gizmo is the easiest way to learn\n\n- AI Import: Import anything and turn it into flashcards fast! You can convert Quizlet, Anki, YouTube, PDF, Notes, PowerPoint, and more!\n- Scan notes: Scan handwritten notes to turn them into flashcards and quizzes\n- Quizzing: Fun quizzes make learning feel like a game\n- Spaced repetition and active recall: Gizmo uses the most advanced techniques to help you remember what you learn\n- Pre-made decks: Quickly find 1,000,000+ free public flashcards made by other s"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 12,
+      "app_id": "1484296272",
+      "name": "Knowunity: AI Study & Homework",
+      "artist": "Knowunity GmbH",
+      "summary": "Hey, I'm Knowie - your new way of learning. Whatever you're working on, I'll help you understand it, remember it, and walk into your next SAT, ACT, or AP feeling ready. 30 million students already study with me, I am created by the best students and the core tools are free.\n\nThis is a the new way of learning - here is how we do it. Everything runs through one place: your exam plan. Instead of a pile of separate features, I pull it all together - flashcards, quizzes, summaries, mock exams, voice "
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 13,
+      "app_id": "546473125",
+      "name": "Quizlet: More than Flashcards",
+      "artist": "Quizlet Inc",
+      "summary": "Whatever you're studying, a language, the MCAT, or next week's history quiz, Quizlet helps you turn any material into personalized study tools, then practice with the methods that actually work for you.\n\nOver 60 million students, teachers, and lifelong learners use Quizlet to study smarter, including 2 in 3 high schoolers and 1 in 2 college students. Students say Quizlet is the fastest way to prepare for a test and 87% say it helps them build a real study habit.\n\nTurn any material into study too"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 14,
+      "app_id": "480883488",
+      "name": "Canvas by Instructure",
+      "artist": "Instructure Inc.",
+      "summary": "Your learning, anywhere.\nStay connected to your courses with the official Canvas app for learners. Whether you’re in class, commuting, or offline, Canvas helps you stay organized and engaged.\n\nNote for instructors: For teaching and grading features, use the Canvas Teacher app.\n\nWhat you can do\n• Organize: View grades, track assignments, homework, and schoolwork; get reminders, push notifications and add customizable widgets for quick access\n• Engage: Send messages, join class discussions and col"
+    },
+    {
+      "source": "AppStore-Education",
+      "genre": "Education",
+      "rank": 15,
+      "app_id": "1019442026",
+      "name": "Simply Piano: Learn Piano Fast",
+      "artist": "Simply Ltd",
+      "summary": "Simply Piano is a fast and fun way to learn piano, from beginner to pro. Works with any piano or keyboard. Chosen as one of the best iPhone apps.\n\n- Tons of fun songs like Imagine, Chandelier, All Of Me and Counting Stars, also J.S. Bach\n- Includes courses for different musical tastes and playing levels\n- Learn the basics step-by-step from reading sheet music to playing with both hands\n- Slow down library songs to choose your own pace for easy learning\n- Personalized 5-Min Workouts ensuring you "
+    }
+  ],
+  "reviews": [
+    {
+      "source": "Review-Productivity",
+      "app_name": "ChatGPT",
+      "app_genre": "Productivity",
+      "rating": 1,
+      "title": "Not trustworthy",
+      "content": "Valuable information was not saved and not accessible even though I was told it would be."
+    },
+    {
+      "source": "Review-Productivity",
+      "app_name": "ChatGPT",
+      "app_genre": "Productivity",
+      "rating": 1,
+      "title": "SAVE THE UNIVERSE!",
+      "content": "Bro, I’m actually not even joking like what the heck why does it use so much water like you’re actually so bad I hate ChatGPT so much. I’m gonna give you one star because you use too much water and also your responses are fast but then if I tell you to do something, you don’t even do it so no."
+    },
+    {
+      "source": "Review-Productivity",
+      "app_name": "ChatGPT",
+      "app_genre": "Productivity",
+      "rating": 1,
+      "title": "Stop Making ChatGPT More Complicated!",
+      "content": "Please stop updating this damn app every five minutes! You keep changing everything, and nobody knows where anything is anymore. At least give us a tutorial when you make these changes.\n\nI pay for ChatGPT because it was simple, practical, and easy to use. Now you’ve added so much stuff that even finding the live voice feature has become frustrating. Every update moves things around, and I waste my time trying to find them.\n\nI want to SAVE time, not waste it learning how to use the same app over and over again.\n\nGive us a simple version at a reasonable price, and offer a more expensive version with all these extra features for people who actually want them.\n\nMore features don’t make an app better when they make it harder to use. This is ridiculously frustrating!"
+    },
+    {
+      "source": "Review-Productivity",
+      "app_name": "ChatGPT",
+      "app_genre": "Productivity",
+      "rating": 1,
+      "title": "Horrible update",
+      "content": "I hate when they update something. They change something especially for the worst. I don’t know why that DOT default setting when you open up the app."
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "Genuinely awful",
+      "content": "For the last week or so, everyone I’ve called,including myself, haven’t been able to turn speaker on. Every call is stuck in receiver mode and unable to be fixed. Fix this soon"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "Lot of issues lately",
+      "content": "I keep searching and it fails every time and so slow lately same as Gemini app. Muse is is actually being a better tool search lately"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "Not able to cancel Subscription charges",
+      "content": "Google has been charging me about three dollars for a subscription for months. I have been trying to cancel the subscription since September and have not been able to. Google wants me to sign in with an admin account, but they won’t let me sign in using the only account that I have. I have tried to contact Google support and have not been able to reach a live person, and the AI doesn’t seem to understand what I need. My next step is going to have to be to request a different card number from my credit card company."
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "Ai garbage",
+      "content": "I will no longer be using Google. I don’t want your Ai personal agent. You are no longer a search engine you are Ai slop"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "App not opening",
+      "content": "App has not been opening for the last 2 days after a update By the saints! What sorcery is this? I am utterly confounded by the peculiarity of this situation!"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "1am nightmare",
+      "content": "We arrived at 1:00 AM to a line of over 30 people with only one employee working the counter—a second person didn't even show up until 20 minutes later. Exhausted families with babies were stuck waiting in the middle of the night, and Avis was the only rental counter with a line like this. Completely unacceptable staffing for late-night arrivals. Shame on you"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "Incognito mode",
+      "content": "It simply should not exist or there should be a way to turn it off or lock it for Kids safety"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "Updated app and now frozen",
+      "content": "Every time I open an old tab the screen goes completely blank and the app is frozen. Cannot open pages even after closing app and restarting. This is what I get for updating…"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "Why",
+      "content": "It doesn’t save my tabs so I click off of it to find how to spell what I’m trying to look up and when I click back over is doesn’t even save as a tab"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "So much worst",
+      "content": "Google was my go to for so many years. And then they really messed it up.  Like so much tech that started out helpful they clearly have moved useful WAY down in priority behind profits. Suspect they sell any and everything they can gather from you.    Instead of relevant web site it now have a half dozen ads from sites that are just selling stuff.  Even if you are shopping the sites are not necessarily relevant.  Now they have AI.  You have to go through AI to get to the advertised worthless sites. Im getting to the point i hate google."
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 1,
+      "title": "Why always asking to use",
+      "content": "I swear…  if this app asks me to use it one more time when I’m in safari. If I want to waste that much time in my day I’ll use it"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "This APP PUTS YOU IN RESTRICTION FOR NO VALID REASON",
+      "content": "I only had the app not even 24 hours, it restricted my account due to usage policy , I read the policies there is no policy of that. I haven’t even been on the app because I just downloaded it. If I can give no stars, I would."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Legit",
+      "content": "I put one star so ppl who looks at the critical reviews can see it’s not a scam. They probably are selling ur info to Israel but I need any money I can get fr. You do have to watch an ad for like everything tho it’s kinda annoying but understandable."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Estafa",
+      "content": "Me robaron. Es una estafa nunca enviaron mi transferencia a PayPal y solo dicen que el canje fue bloqueado. Sin explicación, sin devolución de puntos, sin solución, un solo nombre, robo."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "App SUCKS",
+      "content": "Too many ads, too many videos to watch!! I want to track my walking not play games or watch videos."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "account restricted",
+      "content": "i just recently started using this app like 3 days ago i believe, and i tried to cash out for the first time when they proceeded to tell me my account has been indefinitely restricted, and gave instructions on how to appeal the ban. i followed the instructions and was told that they will not be lifting the restriction, but they also will not be telling me WHY i've been banned from payouts. literally the first time i'd ever tried to transfer money and it immediately banned me."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Horrible time waster",
+      "content": "This app is a horrible time suck.  I got lost in about 5 layers of money earning scam apps.  I consider this one the same."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Too many ads",
+      "content": "You can claim some points without watching ads, other times there is an option to watch ads to claim. But what got me to uninstall immediately is the random ads that pop up without any opt-in or warning, or the vague wording of “2x points in 30seconds” where the 30 seconds is watching an ad that actually makes you click a bunch of buttons to clear it which takes way more than just the 30 second ad. Your attention is more valuable than the fractions of a penny this app promises you. And I didn’t appreciate having my attention hijacked without the opportunity to consent!!"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Asking for hospital records - weird as hell",
+      "content": "Lot of ads. Had a pop-up that they’re asking for hospital records and a copy of my ID??? Please not share your personal health information with random apps."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Get away! Scam and data collection",
+      "content": "This app is a fraud, don’t give you anything also just try to collect all data possible from you!"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Still a scam whatever name they use",
+      "content": "Change names but still a scam whatever name the app calls itself today\n\nNo I don’t want to change my review, I wished people would read “the most recent reviews” not all the fake reviews that the developer uses to paint a picture of integrity which this app fails at.  If I could do less than 1 star I would.  I like transparency not name changing to suck in a new round of unsuspecting customers.\n\nUpdated: 12/2/2026\n\nThis is still a scam no payouts and impossible to make a dime and I walk 10k each and everyday."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Hard to claim points",
+      "content": "I kept clicking on claim points for eight hours sleep, and it failed to acknowledge my claim. It kept asking me and eventually it said it expired."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Health or Game play‼️",
+      "content": "It’s constantly taking me to games. I just want to monitor my health activities. Geez ‼️"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Such a Scam",
+      "content": "I redeemed my first dollar, and it has been pending verification for several days. Deleted the app after I patiently waited for this to be “approved” by your staff. Just another excuse to steal information and track people.  Sick. Would give zero stars if I could."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Never got my money",
+      "content": "I tried to get 5$ from Cash App and the app just took my points and got no money 💔"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Lots of glitches",
+      "content": "When I try to log water drank, it’s hit or miss whether it logs it.  When I tried to convert coins to cash, it only gave me $1 when I had enough to get $3.  I took a survey that was supposed to give me 10,000 coins.   I never got them.  I’m not impressed."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 1,
+      "title": "Scam.",
+      "content": "I signed up under the referral program literally yesterday. I’ve invited people to join as well and completed almost every task. They refuse to let me withdraw and claim my account has been restricted and can not be changed due to a privacy policy that I apparently broke? I didn’t do anything wrong on this app. I’m literally a new app user and I have $14 pending. They refuse to pay and won’t even give me an explanation as to why or how my account is restricted. They say they can’t disclose that information to me even though I am the account owner. This is ridiculous and a waste of time. I would never recommend this app to anyone. They lie just to get people to join their app and waste time."
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 1,
+      "title": "No",
+      "content": "Um so I deleted to a Boca to do something and when I did it  a week ago my stuff I bought came back but know it’s not I have spent over 300$ on this game"
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 1,
+      "title": ":(",
+      "content": "Maybe you could do a little update because I don’t like the fact that there is not enough characters so we have to use all of the characters to make a family and have no more room to make another family and I don’t like the fact that we can’t make our phones or our pets and can’t have build our own house and they don’t have pet stuff and you can’t even make it storm and a tornado comes. I really want to do that for my role-play so please make it like fun and nice and we can’t even get the packs cause we just have to pay for it so please Toca Boca keep doing update and stuff"
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 1,
+      "title": "dont recommend but wtvr",
+      "content": "it was pretty decent then the stupid game made me lose $10 whole dollars and they wouldn’t give me my money back so don’t spend money on the game thats it just enjoy it i guess"
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 1,
+      "title": "Give me packs back",
+      "content": "Hi Toca Boca I’m very disappointed with the new bug update it deleted all my packs"
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 1,
+      "title": "REALLY!!!",
+      "content": "I haven’t played in a while but when I joined all of my stores and places you can go are gone I spent like fifty dollars on that. Idk if this is a new update but I would like my stores back.PLEASE RESPOND!! You still ain’t respond and it’s been months??"
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 1,
+      "title": "The new ID feature",
+      "content": "My characters keep away every time I get stuff from the post office it disappears so I can’t even play the game. I’m really sad about it. It’s just my favorite game but now it’s not."
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 1,
+      "title": "Insane",
+      "content": "Every single month they update the game and despite being able to still give you the gifts they force you to update\tit with insane amounts of storage taken, I have nothing good to say about this."
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 1,
+      "title": "Why would reset my toca boca",
+      "content": "I have not been playing in like 8 months and it reset and I cried my self to sleep"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 2,
+      "title": "Google Praised or Punishment?",
+      "content": "I used to enjoy Google when it shared the whole story with just one click. Now you click 2 or 3 times to get a portion of a story. And often I could read a more complete version if I would sign up for  X. I’m not giving Musk any of my attention. Or there is some other source that I would have to subscribe to. I’m not spending more."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "Too many repeated notifications.",
+      "content": "I keep getting the same notifications over and over. I will probably turn notifications off, but it continues."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "I’m not sure how to rate fairly yet",
+      "content": "You can earn points for up to 10,000 steps a days(100ptsX2 with bonus) but I average over 20,000 steps 5 days a week and a few random point her and there. I’ve only had the app about a week and wasn’t redeeming everyday but when I did click redeem I had over 1400 pts but some disappeared. I was able to redeem $1 for 1250 pts. I will see what happens if I can remember to collect pts everyday"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "Hard to use",
+      "content": "Too many adds and too complicated to figure out. Not intuitive and the adds kept freezing the app.  Deleted after trying to figure it out for an hour"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "It’s alright",
+      "content": "Issues are 1. Way too many ads 2. They just want to sell your info 3. They make a lot by selling your info and you get 1 dollar and they get $10 I don’t recommend this"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "So far; it’s just like the others",
+      "content": "Currently, I haven’t even finished setting it up; and I’m being flooded with ads!!!\nKinda greedy for the app to make money off the advertising and off the users!!!"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "Doesn’t pay me",
+      "content": "The app claims it’s for 16+ I’m 17 when I try to withdraw my money to my cashapp card it says it’s not allowed to send the money to me bc I’m not 18+ how are am I supposed to send money to my card when it doesn’t let me."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "Some Issues",
+      "content": "I’d give this App more stars had I not had two problems.\n1) I can’t get past the reminder at the bottom of the page to open physical activities so it can reward me for walking.  Everything is turned on for AHealth to use. \n2) I had 1262 coins.  I agreed to sign in every day for 21 days to earn $5, and 1200 coins vanished from my total to 62.  Of course, I can’t look to where they’ve gone because I can’t do anything on this App until it recognizes all I’ve turned on under AHealth in my settings.  So 2 stars for now."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "Absolutely obnoxious with ads",
+      "content": "This would be a great app but literally every time I touch something on the screen there’s an ad in my face that I can’t “x” out of. It’s absolutely ridiculous and extremely annoying. 2 stars because it’s so absurd with how many there are."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "I want to like it...",
+      "content": "Maybe it gets better but so far it's just constant ads and often impossible to click back to the app itself without doing a survey or watching an ad about a sorting game. I'll give it another little while but sheesh."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "BitePal: Food Calorie Tracker",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "Overpriced, AI is terrible",
+      "content": "The good: the raccoon is fun and seems to keep me logging, which is a good thing. The bar code reader works well.\nThe bad: app was advertised on Facebook as $19.99 if you paid for a year all at once. I was charged $48.99. Told me there was nothing they could do. The AI feature needs serious work. You’re supposed to be able to describe a good or take a picture and it will give you estimated calories and macros. The values have been wildly high compared with other sites or with published values for the foods. Overall, there are much better, cheaper apps out there."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "BitePal: Food Calorie Tracker",
+      "app_genre": "HealthFitness",
+      "rating": 2,
+      "title": "It’s ok",
+      "content": "Not the best the AI is of little help\nUnless you’ve got your food\nOn the scale. \nIt also doesn’t let you see detailed macros like vitamins, sodium, etc \nThe raccoon is cute and all but if you’re really trying to lose weight and change your lifestyle this app will leave you wanting."
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 2,
+      "title": "Why",
+      "content": "So I like the game and all but game developers when I tried to do the id to share with someone it did not work like what the hell please fix this bug"
+    },
+    {
+      "source": "Review-Education",
+      "app_name": "Toca Boca World: Game & Play",
+      "app_genre": "Education",
+      "rating": 2,
+      "title": "My characters are behind the bed every",
+      "content": "In the mansion it puts my character behind the bed every time no matter what and please add more clothing for the girls"
+    },
+    {
+      "source": "Review-Productivity",
+      "app_name": "ChatGPT",
+      "app_genre": "Productivity",
+      "rating": 3,
+      "title": "Botched dot rollout",
+      "content": "New dot roll out erased all my preferences and took away options to customize appearance. Smh"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 3,
+      "title": "Cool but you should fix something",
+      "content": "When I use google Ai, I talk with Ai but the send blue bottom are gone sometimes, can you fix it?"
+    },
+    {
+      "source": "Review-Utilities",
+      "app_name": "Google",
+      "app_genre": "Utilities",
+      "rating": 3,
+      "title": "Better before google",
+      "content": "When Fitbit had its own app, it was amazing. Ever since google got involved, it’s not nearly as good. Very slow, inaccurate, not as appealing to the eye. Takes 3-4 swipes to download info and half the time it’s incomplete, blank or just wrong. I want my old app back"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 3,
+      "title": "Unintelligent AI",
+      "content": "I admit that I did like this app. It is effective in getting you too keep an eye on your health, your movement etc.. it does also payout as it claims too \nHowever, I added my husband, my son and daughter-in-law, and four of my grandkids and so far, none of us have been able to add all of us onto each other’s app in the team building/sharing section as it only allows five team members and seems to choose your team members for you even when you’ve invited others \n\nI cannot add my husband my daughter-in-law cannot add her daughter. My son has not been able to add people \n\nMy husband, son and granddaughter walk about 15,000 steps a day and climb about 10 flights of stairs compared to the rest of us at about 5,000 steps and 5 flights of stairs \nThe first few days it clocked them normally and it now is always off or wrong for all of us\nMarking them in on well under 10,000 Les than they actually did \nWe all did this together to try and encourage each other to move more and we have decided tha"
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 3,
+      "title": "Gonzo",
+      "content": "I think the app is cool but asks way too many personal questions which I feel are unnecessary to what the app is supposed to be helping you with."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 3,
+      "title": "A healthy 2026-2027",
+      "content": "I’m still learning how to navigate this app. I use my iPad so some movements don’t record. However, there are a lot of aspects I do appreciate."
+    },
+    {
+      "source": "Review-HealthFitness",
+      "app_name": "AHEALTH: Get Healthy Get Paid",
+      "app_genre": "HealthFitness",
+      "rating": 3,
+      "title": "Great idea with poorly designed app",
+      "content": "App is a great idea but poorly designed application limits usability. With frequent freezing high battery drain and a cluttered interface. It could be easily a top application for getting people into fitness once it’s been looked into."
+    }
+  ],
+  "producthunt": [
+    {
+      "source": "ProductHunt",
+      "title": "Toat",
+      "summary": "<p>\n            AI assistant with its own phone, so you can put yours down\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/toat?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1339632?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/toat"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Marsell",
+      "summary": "<p>\n            Content, marketing and sales on autopilot\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/marsell?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1294053?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/marsell"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Notion Notetaker",
+      "summary": "<p>\n            Meeting memory for you, your team and your AI agents\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/notion?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1338937?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/notion"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "CybeDefend Open Source",
+      "summary": "<p>\n            The open source Snyk alternative your coding agent runs\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/cybedefend?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1310127?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/cybedefend"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "DockDoor Pro",
+      "summary": "<p>\n            A Mac Dock with window previews, on every display\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/dockdoor-pro?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1339434?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/dockdoor-pro"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Clipjack",
+      "summary": "<p>\n            Turn GTA VI streams into clips people replay\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/clipjack?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1322203?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/clipjack"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Backup Atlas",
+      "summary": "<p>\n            Menu-bar companion for Apple's Time Machine\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/backup-atlas?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1337092?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/backup-atlas"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Molmo 3",
+      "summary": "<p>\n            Open 4B/8B vision-language models with 3D grounding\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/allen-institute-of-artificial-intelligence?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1342905?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Excalideo",
+      "summary": "<p>\n            The video editor for humans and AI agents\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/excalideo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1337833?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/excalideo"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "ccdeck",
+      "summary": "<p>\n            Credit card comparison sourced directly from provider terms\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/ccdeck?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1337856?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/ccdeck"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Automono",
+      "summary": "<p>\n            A black & white print of every iPhone photo, automatically\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/automono?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1322148?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/automono"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Deskora",
+      "summary": "<p>\n            Animated seasonal effects over your Mac desktop\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/deskora-desktop-effects-for-mac?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1342138?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "SHOTCOUNT",
+      "summary": "<p>\n            AI that counts every basketball shot, live, from your phone\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/shotcount?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1335803?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/shotcount"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Wispr Flow Canto-2",
+      "summary": "<p>\n            Wispr Flow's new speech model, 10x bigger than Canto-1\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/wisprflow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1329640?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/wisprflow"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "ROOTKey MCP",
+      "summary": "<p>\n            Connect any AI assistant to ROOTKey, with your permissions\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/rootkey-mcp?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1304365?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/rootkey-mcp"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Naksa",
+      "summary": "<p>\n            Free self-hostable PDF signing, whiteboard & diagram studio\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/naksa?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1343623?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/naksa"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Little Guard",
+      "summary": "<p>\n            Leave agents running and lock it if someone touches your Mac\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/little-guard?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1341502?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/little-guard"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Quantum Guard for Mac",
+      "summary": "<p>\n            Find and fix the post-quantum gaps on your Mac\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/quantum-guard-for-mac?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1343589?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/quantum-guard-for-mac"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Burrow for Mac",
+      "summary": "<p>\n            Finder meets Notion, on your own files\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/burrow-for-mac-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1338518?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/burrow-for-mac-2"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "still.boom",
+      "summary": "<p>\n            Apple Music on a cassette deck you can flip\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/still-boom?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1328239?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/still-boom"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Catchy 2.0",
+      "summary": "<p>\n            The Pomodoro timer for Figma that turns focus into Pokémon\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/catchy?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1326181?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/catchy"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "AsoX",
+      "summary": "<p>\n            ASO with Apple Ads data for indie iOS & Android developers\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/asox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1343184?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/asox"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Hannes Free Music Tools",
+      "summary": "<p>\n            8 instant Rust-WASM browser music tools\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/hannes-free-music-tools?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1335484?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Personae",
+      "summary": "<p>\n            Run multiple Claude accounts at once\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/personae-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1343014?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/personae-4"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "posy",
+      "summary": "<p>\n            Say how you feel, and posy grows the flowers that say it\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/posy-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1325130?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/posy-3"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Writer Mode",
+      "summary": "<p>\n            A calm, accessible workspace for writing, research & AI\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/writer-mode?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1342643?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/writer-mode"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Furl",
+      "summary": "<p>\n            Get back the space your dev tools and AI agents left behind\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/furl?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1323322?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/furl"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "arewepostquantum.com",
+      "summary": "<p>\n            Check if your website uses post-quantum TLS\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/polylane?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1342541?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/polylane"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "Lineage",
+      "summary": "<p>\n            git log --graph for research papers\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/lineage-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1343495?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/lineage-4"
+    },
+    {
+      "source": "ProductHunt",
+      "title": "SoduWork",
+      "summary": "<p>\n            AI that works for every role\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1302849?app_id=339\">Link</a>\n          </p>",
+      "url": "https://www.producthunt.com/products/soduwork"
+    }
+  ]
+}
